@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "title": "Reviewed Agent Skills",
+  "description": "Curated Agent Skills for Cogniplane onboarding and common enterprise workflows.",
+  "repositoryUrl": "https://github.com/Cogniplane/agent-skills-marketplace",
+  "ref": "56429f1599948d76e772e59adce5b28e7c1804d5",
+  "skills": [
+    {
+      "slug": "meeting-brief",
+      "name": "Meeting Brief",
+      "description": "Turn meeting notes into a concise brief with summary, decisions, action items, risks, and open questions.",
+      "subdirectory": "skills/meeting-brief",
+      "publisher": "Cogniplane",
+      "reviewStatus": "official",
+      "tags": ["onboarding", "meetings", "knowledge-work"],
+      "recommended": true,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "exec-summary",
+      "name": "Exec Summary",
+      "description": "Convert long operational or project material into a concise executive summary with key takeaways, risks, and next steps.",
+      "subdirectory": "skills/exec-summary",
+      "publisher": "Cogniplane",
+      "reviewStatus": "official",
+      "tags": ["onboarding", "executive", "summaries"],
+      "recommended": true,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "pdf",
+      "name": "PDF",
+      "description": "Read, extract, merge, split, rotate, watermark, create, fill forms, encrypt/decrypt, and OCR PDF files.",
+      "subdirectory": "skills/pdf",
+      "publisher": "Anthropic",
+      "sourceRepository": "https://github.com/anthropics/skills",
+      "reviewStatus": "pending",
+      "tags": ["documents", "pdf", "knowledge-work"],
+      "recommended": true,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "docx",
+      "name": "Word Documents",
+      "description": "Create, read, edit, and manipulate Word documents (.docx), including tracked changes, comments, formatting, and templates.",
+      "subdirectory": "skills/docx",
+      "publisher": "Anthropic",
+      "sourceRepository": "https://github.com/anthropics/skills",
+      "reviewStatus": "pending",
+      "tags": ["documents", "word", "knowledge-work"],
+      "recommended": true,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "pptx",
+      "name": "PowerPoint",
+      "description": "Create, read, edit, and manipulate PowerPoint presentations (.pptx), including slide decks, templates, and speaker notes.",
+      "subdirectory": "skills/pptx",
+      "publisher": "Anthropic",
+      "sourceRepository": "https://github.com/anthropics/skills",
+      "reviewStatus": "pending",
+      "tags": ["documents", "presentations", "knowledge-work"],
+      "recommended": true,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "xlsx",
+      "name": "Spreadsheets",
+      "description": "Open, read, edit, create, and convert spreadsheet files (.xlsx, .xlsm, .csv, .tsv) with formula and formatting support.",
+      "subdirectory": "skills/xlsx",
+      "publisher": "Anthropic",
+      "sourceRepository": "https://github.com/anthropics/skills",
+      "reviewStatus": "pending",
+      "tags": ["documents", "spreadsheets", "data", "knowledge-work"],
+      "recommended": true,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "doc-coauthoring",
+      "name": "Doc Co-Authoring",
+      "description": "Structured workflow for co-authoring documentation, proposals, technical specs, and decision docs through iterative collaboration.",
+      "subdirectory": "skills/doc-coauthoring",
+      "publisher": "Anthropic",
+      "sourceRepository": "https://github.com/anthropics/skills",
+      "reviewStatus": "pending",
+      "tags": ["documents", "writing", "collaboration", "knowledge-work"],
+      "recommended": false,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "internal-comms",
+      "name": "Internal Communications",
+      "description": "Write internal communications such as status reports, leadership updates, company newsletters, FAQs, incident reports, and project updates.",
+      "subdirectory": "skills/internal-comms",
+      "publisher": "Anthropic",
+      "sourceRepository": "https://github.com/anthropics/skills",
+      "reviewStatus": "pending",
+      "tags": ["communications", "writing", "knowledge-work"],
+      "recommended": false,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "transcribe",
+      "name": "Transcribe",
+      "description": "Transcribe audio files to text with optional speaker diarization and known-speaker hints. Supports interviews, meetings, and recordings.",
+      "subdirectory": "skills/transcribe",
+      "publisher": "OpenAI",
+      "sourceRepository": "https://github.com/openai/skills",
+      "reviewStatus": "pending",
+      "tags": ["audio", "transcription", "meetings", "knowledge-work"],
+      "recommended": true,
+      "skillVersion": "1.0.0"
+    },
+    {
+      "slug": "speech",
+      "name": "Speech",
+      "description": "Generate spoken audio from text for narration, voiceover, accessibility reads, and batch audio prompts via the OpenAI Audio API.",
+      "subdirectory": "skills/speech",
+      "publisher": "OpenAI",
+      "sourceRepository": "https://github.com/openai/skills",
+      "reviewStatus": "pending",
+      "tags": ["audio", "text-to-speech", "accessibility", "knowledge-work"],
+      "recommended": false,
+      "skillVersion": "1.0.0"
+    }
+  ]
+}
