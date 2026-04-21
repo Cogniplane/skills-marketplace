@@ -34,7 +34,7 @@
       "subdirectory": "skills/pdf",
       "publisher": "Anthropic",
       "sourceRepository": "https://github.com/anthropics/skills",
-      "reviewStatus": "pending",
+      "reviewStatus": "community",
       "tags": ["documents", "pdf", "knowledge-work"],
       "recommended": true,
       "skillVersion": "1.0.0"
@@ -46,7 +46,7 @@
       "subdirectory": "skills/docx",
       "publisher": "Anthropic",
       "sourceRepository": "https://github.com/anthropics/skills",
-      "reviewStatus": "pending",
+      "reviewStatus": "community",
       "tags": ["documents", "word", "knowledge-work"],
       "recommended": true,
       "skillVersion": "1.0.0"
@@ -58,7 +58,7 @@
       "subdirectory": "skills/pptx",
       "publisher": "Anthropic",
       "sourceRepository": "https://github.com/anthropics/skills",
-      "reviewStatus": "pending",
+      "reviewStatus": "community",
       "tags": ["documents", "presentations", "knowledge-work"],
       "recommended": true,
       "skillVersion": "1.0.0"
@@ -70,7 +70,7 @@
       "subdirectory": "skills/xlsx",
       "publisher": "Anthropic",
       "sourceRepository": "https://github.com/anthropics/skills",
-      "reviewStatus": "pending",
+      "reviewStatus": "community",
       "tags": ["documents", "spreadsheets", "data", "knowledge-work"],
       "recommended": true,
       "skillVersion": "1.0.0"
@@ -82,7 +82,7 @@
       "subdirectory": "skills/doc-coauthoring",
       "publisher": "Anthropic",
       "sourceRepository": "https://github.com/anthropics/skills",
-      "reviewStatus": "pending",
+      "reviewStatus": "community",
       "tags": ["documents", "writing", "collaboration", "knowledge-work"],
       "recommended": false,
       "skillVersion": "1.0.0"
@@ -94,7 +94,7 @@
       "subdirectory": "skills/internal-comms",
       "publisher": "Anthropic",
       "sourceRepository": "https://github.com/anthropics/skills",
-      "reviewStatus": "pending",
+      "reviewStatus": "community",
       "tags": ["communications", "writing", "knowledge-work"],
       "recommended": false,
       "skillVersion": "1.0.0"
@@ -106,7 +106,7 @@
       "subdirectory": "skills/transcribe",
       "publisher": "OpenAI",
       "sourceRepository": "https://github.com/openai/skills",
-      "reviewStatus": "pending",
+      "reviewStatus": "community",
       "tags": ["audio", "transcription", "meetings", "knowledge-work"],
       "recommended": true,
       "skillVersion": "1.0.0"
@@ -118,7 +118,7 @@
       "subdirectory": "skills/speech",
       "publisher": "OpenAI",
       "sourceRepository": "https://github.com/openai/skills",
-      "reviewStatus": "pending",
+      "reviewStatus": "community",
       "tags": ["audio", "text-to-speech", "accessibility", "knowledge-work"],
       "recommended": false,
       "skillVersion": "1.0.0"
